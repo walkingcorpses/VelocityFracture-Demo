@@ -4,7 +4,7 @@
 
 ### Anti-gravity racing at 360+ km/h through a broken city grid.
 
-**Playable Demo 0.3.5** · Windows 10 / 11 · Controller or keyboard
+**Playable Demo 0.3.6** · Windows 10 / 11 · Controller or keyboard
 
 [**⬇ Download the demo**](https://github.com/walkingcorpses/VelocityFracture-Demo/releases/latest)
 
@@ -47,12 +47,12 @@ Your car changes shape to suit the track: drive the road, hover over gaps, fly, 
   <img src="screenshots/gravity-well.jpg" width="49%" alt="Gravity Well">
   <img src="screenshots/tracks.jpg" width="49%" alt="Track select">
   <img src="screenshots/night-run.jpg" width="49%" alt="Skyline Run at speed">
-  <img src="screenshots/grid-override.jpg" width="49%" alt="Grid Override destruction (early build)">
+  <img src="screenshots/grid-override.jpg" width="49%" alt="Grid Override: falling tower">
 </p>
 
 ## Install
 
-1. Download **`VelocityFracture-Demo-0.3.5-Setup.exe`** from [Releases](https://github.com/walkingcorpses/VelocityFracture-Demo/releases/latest).
+1. Download **`VelocityFracture-Demo-0.3.6-Setup.exe`** from [Releases](https://github.com/walkingcorpses/VelocityFracture-Demo/releases/latest).
 2. Run it and follow the installer.
 3. Launch **VELOCITY FRACTURE Demo** from the Start menu or the desktop.
 
